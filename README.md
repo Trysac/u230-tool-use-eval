@@ -1,7 +1,6 @@
 # tool-use-eval
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-tool-use-eval)](https://pypi.org/project/trysac-tool-use-eval/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-tool-use-eval)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u230-tool-use-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u230-tool-use-eval/actions/workflows/ci.yml)
 
 Score function-calling outputs against expected calls: schema checks, acceptable-value sets per argument, order-insensitive parallel calls and per-failure-code summaries.
@@ -12,8 +11,10 @@ Teams that change a prompt or a model need to know whether it still calls the ri
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-tool-use-eval
+pip install "git+https://github.com/Trysac/u230-tool-use-eval"
 ```
 
 Import name is `tool_use_eval`. Requires Python 3.10 or newer. No runtime dependencies.
